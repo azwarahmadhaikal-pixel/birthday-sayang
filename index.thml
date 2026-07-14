@@ -1,0 +1,55 @@
+from pathlib import Path
+
+html = """<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Naila Sayang ❤️</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ff7eb3,#ff4f9a);color:#fff;text-align:center;overflow:hidden}
+#cover,#main{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+#main{display:none}
+button{padding:14px 30px;border:none;border-radius:30px;font-size:20px;background:#fff;color:#ff2d7a;cursor:pointer}
+h1{font-size:3em}p{max-width:700px;line-height:1.8;font-size:20px}
+.heart{position:fixed;bottom:-30px;font-size:22px;animation:fly 7s linear infinite;opacity:.8}
+@keyframes fly{to{transform:translateY(-110vh);opacity:0}}
+#count{font-size:24px;font-weight:bold;margin:20px}
+</style>
+</head>
+<body>
+<div id="cover">
+<h1>🎂 Happy Birthday 🎂</h1>
+<h2>Naila Sayang ❤️</h2>
+<button onclick="openGift()">🎁 Buka Hadiah</button>
+</div>
+
+<div id="main">
+<h1>Selamat Ulang Tahun, Naila Sayang ❤️</h1>
+<div id="count"></div>
+<p id="text"></p>
+<p><b>Dari Azz ❤️</b></p>
+<audio id="music" controls>
+<source src="">
+</audio>
+<p><small>Tambahkan lagu favoritmu pada tag audio jika diinginkan.</small></p>
+</div>
+
+<script>
+const msg=`Selamat ulang tahun Naila Sayang.
+
+Semoga di usia yang baru ini kamu selalu sehat, bahagia, dimudahkan dalam setiap langkah, dan semua impianmu tercapai.
+
+Terima kasih sudah menjadi seseorang yang begitu berarti.
+
+Semoga senyum kamu selalu ada setiap hari.
+
+Aku akan selalu mendoakan yang terbaik untukmu.
+
+Happy Birthday ❤️
+
+Love,
+Azz`;
+
+let i=0;
+function
